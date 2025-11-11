@@ -1,7 +1,7 @@
 {
   "Type" : "AWS::EC2::VPC",
   "Properties" : {
-      "CidrBlock" : String,
+      "CidrBlock" : Boolean,
       "EnableDnsHostnames" : Boolean,
       "EnableDnsSupport" : Boolean,
       "InstanceTenancy" : String,
