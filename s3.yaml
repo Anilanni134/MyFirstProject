@@ -15,7 +15,7 @@
       "MetadataTableConfiguration" : MetadataTableConfiguration,
       "MetricsConfigurations" : [ MetricsConfiguration, ... ],
       "NotificationConfiguration" : NotificationConfiguration,
-      "ObjectLockConfiguration" : ObjectLockConfiguration,
+      "ObjectLockConfiguration" : Object,
       "ObjectLockEnabled" : Boolean,
       "OwnershipControls" : OwnershipControls,
       "PublicAccessBlockConfiguration" : PublicAccessBlockConfiguration,
@@ -24,4 +24,4 @@
       "VersioningConfiguration" : VersioningConfiguration,
       "WebsiteConfiguration" : WebsiteConfiguration
     }
-}
+
